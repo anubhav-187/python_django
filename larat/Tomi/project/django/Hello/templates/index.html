@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Ice Creams{% endblock title %}
+
+{% block body %}
+<div class="container-fluid px-0">
+    <!-- Carousel Section -->
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="https://imgs.search.brave.com/4_YU5HYUL_2746kopZeU4NxnwzYrNqUqoSGuXm_ELZc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/MTg4MTAxMjUyMzAt/ZThlMjI3MTM1NGY1/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZpeGxp/Yj1yYi00LjEuMCZp/eGlkPU0zd3hNakEz/ZkRCOE1IeHpaV0Z5/WTJoOE1UaDhmR2xq/WlNVeU1HTnlaV0Z0/ZkdWdWZEQjhmREI4/Zkh3dw" class="d-block w-100" alt="Ice Cream Variety">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Welcome to Ice Creams Club</h2>
+                    <p class="lead">Discover our delicious range of premium ice creams</p>
+                    <a href="#services" class="btn btn-primary btn-lg mt-3">Explore Flavors</a>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="https://media.gettyimages.com/id/157472912/photo/ice-cream-composition-on-a-bowl.jpg?s=612x612&w=gi&k=20&c=AniWX1OhaarUxCkgjUoKiA3bKVllK0upCylW6Z0PCMQ=" class="d-block w-100" alt="Ice Cream Bowl">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Fresh & Natural Ingredients</h2>
+                    <p class="lead">Made with the finest quality ingredients for the perfect taste</p>
+                    <a href="#about" class="btn btn-outline-light btn-lg mt-3">Our Story</a>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" class="d-block w-100" alt="Ice Cream Shop">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Visit Our Store</h2>
+                    <p class="lead">Experience the magic of Harry's in person</p>
+                    <a href="#contact" class="btn btn-warning btn-lg mt-3">Find Locations</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div>
+
+<!-- Additional Content Sections -->
+<div class="container my-5">
+    <!-- About Section -->
+    <div class="row align-items-center mb-5" id="about">
+        <div class="col-md-6">
+            <h2 class="display-5 fw-bold text-primary">About Harry Ice Creams</h2>
+            <p class="lead">Since 1985, Harry Ice Creams has been serving the most delicious and creamy ice creams in town. Our secret family recipes and commitment to quality make us the favorite choice for ice cream lovers.</p>
+            <a href="/about" class="btn btn-outline-primary">Learn More About Us</a>
+        </div>
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="img-fluid rounded shadow" alt="Ice Cream Shop Interior">
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="row my-5" id="services">
+        <div class="col-12 text-center mb-4">
+            <h2 class="display-5 fw-bold text-primary">Our Services</h2>
+            <p class="lead">We offer a wide range of ice cream services to satisfy your cravings</p>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="fas fa-ice-cream fa-3x text-primary mb-3"></i>
+                    <h5 class="card-title">Premium Ice Creams</h5>
+                    <p class="card-text">Over 50 flavors of premium, handcrafted ice creams made with natural ingredients.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="fas fa-birthday-cake fa-3x text-primary mb-3"></i>
+                    <h5 class="card-title">Custom Cakes</h5>
+                    <p class="card-text">Custom ice cream cakes for birthdays, anniversaries, and special occasions.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="fas fa-truck fa-3x text-primary mb-3"></i>
+                    <h5 class="card-title">Home Delivery</h5>
+                    <p class="card-text">Fast and reliable home delivery to enjoy our ice creams wherever you are.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Contact Section -->
+<div class="bg-light py-5" id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2 class="display-5 fw-bold text-primary">Visit Us Today</h2>
+                <p class="lead mb-4">Come experience the magic of Harry Ice Creams</p>
+                <a href="/contact" class="btn btn-primary btn-lg">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .carousel-item {
+        height: 70vh;
+        min-height: 500px;
+    }
+    
+    .carousel-item img {
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+    }
+    
+    .carousel-caption {
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 10px;
+        padding: 2rem;
+    }
+    
+    .card:hover {
+        transform: translateY(-5px);
+        transition: transform 0.3s ease;
+    }
+</style>
+{% endblock body %}
